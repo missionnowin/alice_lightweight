@@ -1,16 +1,16 @@
 name: alice_lightweight
 description: Lightweight Alice version. Removed additional dependencies except dio.
-version: 4.0.0
+version: 4.0.1
 homepage: https://github.com/jhomlala/alice
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ">=3.10.0"
 
 dependencies:
   flutter:
     sdk: flutter
   dio: ^5.9.2
   rxdart: ^0.28.0
-  share_plus: ^12.0.2
+  share_plus: ^13.1.0
   path_provider: ^2.1.5
   http: ^1.6.0
