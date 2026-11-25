@@ -3,7 +3,7 @@ import 'package:alice_lightweight/model/alice_http_call.dart';
 import 'package:alice_lightweight/model/alice_http_response.dart';
 import 'package:alice_lightweight/utils/alice_constants.dart';
 import 'package:alice_lightweight/utils/alice_custom_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AliceCallListItemWidget extends StatelessWidget {
   final AliceHttpCall call;

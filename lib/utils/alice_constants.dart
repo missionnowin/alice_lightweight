@@ -1,5 +1,5 @@
 import 'package:alice_lightweight/utils/alice_custom_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AliceConstants {
   static Color red(AliceCustomColors customColors) =>

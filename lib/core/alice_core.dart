@@ -5,7 +5,7 @@ import 'package:alice_lightweight/model/alice_http_error.dart';
 import 'package:alice_lightweight/model/alice_http_response.dart';
 import 'package:alice_lightweight/ui/page/alice_calls_list_screen.dart';
 import 'package:alice_lightweight/utils/alice_custom_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rxdart/rxdart.dart';
 
 class AliceCore {
