@@ -74,9 +74,9 @@ class _AliceCallDetailsScreenState extends State<AliceCallDetailsScreen>
           onLongPress: () => widget.core.quickShareAction?.call(call),
           child: Builder(builder: (context) {
             //location of the button based on this context, so the share dialog will be shown in correct place
-            final RenderBox button = context.findRenderObject() as RenderBox;
-            final Offset buttonPosition = button.localToGlobal(Offset.zero);
-            final Size buttonSize = button.size;
+            final RenderBox? button = context.findRenderObject() as RenderBox?;
+            final Offset buttonPosition = button?.localToGlobal(Offset.zero) ?? Offset.zero;
+            final Size buttonSize = button?.size ?? Size.zero;
 
             return FloatingActionButton(
               backgroundColor: AliceConstants.lightRed(widget.customColors),
